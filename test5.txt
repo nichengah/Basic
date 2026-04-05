@@ -1,0 +1,17 @@
+function a 
+function a 5*(F-32)/9
+function a FtoC
+function subtract 5 1
+function add 5 a+b
+if x<5 then xIsSmall
+FtoC: C = 5*(F-32)/9
+return
+F=72
+gosub FtoC
+PRINT C
+for A = 0 to 10
+PRINT A
+next A
+end
+while x < 5 endWhileLabel
+x = x + 1

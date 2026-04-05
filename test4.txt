@@ -1,0 +1,7 @@
+data "a", "ab", 2, 1, 1.0, 2.0
+data "a" 2 2.0
+data "a" 2 3.0
+read abc, ab
+read abc ab
+input "a" a, ab
+PRINT "a","a"
